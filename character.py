@@ -1,4 +1,4 @@
-"""Character text splitters."""
+""" Character text splitters."""
 
 from __future__ import annotations
 
