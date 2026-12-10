@@ -1,4 +1,4 @@
-# 🚀 RAG-based Document Assistant
+# 🚀 RAG - based Document Assistant
 
 ## 📌 Overview
 This project is a Retrieval-Augmented Generation (RAG) system that enables users to query documents and receive accurate, context-aware answers using Large Language Models (LLMs). It combines semantic search with generative AI to improve response relevance and reliability.
